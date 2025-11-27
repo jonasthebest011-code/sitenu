@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transforme sua visão em realidade. Conecte-se conosco e descubra soluções inovadoras para impulsionar seu negócio.">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <main class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title" data-testid="text-hero-title">
+                    Aumente seu limite NU
+                </h1>
+                <p class="hero-description" data-testid="text-hero-description">
+                    A campanha "N-Possibilidades", em nova temporada de liberação.
+                </p>
+                <div class="cta-container">
+                    <button 
+                        id="ctaButton" 
+                        class="btn btn-primary btn-lg" 
+                        data-testid="button-cta-main"
+                    >
+                        <span id="buttonText">
+                            Comece Agora
+                            <svg class="icon-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                        <span id="buttonLoader" class="loader hidden">
+                            <svg class="spinner" width="20" height="20" viewBox="0 0 24 24">
+                                <circle class="spinner-circle" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"/>
+                            </svg>
+                            Carregando...
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
